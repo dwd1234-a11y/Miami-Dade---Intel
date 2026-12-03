@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-02T03:47:00.168030Z",
+  "fetched_at": "2026-12-03T08:28:10.363836Z",
   "source": "RealForeclose.com \u2014 Miami-Dade County Foreclosure Auctions",
   "date_range": {
-    "from": "2026-12-02",
-    "to": "2027-03-02"
+    "from": "2026-12-03",
+    "to": "2027-03-03"
   },
-  "total": 11,
-  "with_address": 10,
+  "total": 14,
+  "with_address": 11,
   "records": [
     {
-      "doc_num": "2018-010820-CA-01",
+      "doc_num": "2016-002450-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -42,11 +42,11 @@
       "score": 90
     },
     {
-      "doc_num": "2023-027169-CA-01",
+      "doc_num": "2018-006005-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -75,11 +75,11 @@
       "score": 90
     },
     {
-      "doc_num": "2024-000006-CA-01",
+      "doc_num": "2019-011071-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -108,11 +108,11 @@
       "score": 90
     },
     {
-      "doc_num": "2024-003125-CA-01",
+      "doc_num": "2019-028750-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -141,11 +141,11 @@
       "score": 90
     },
     {
-      "doc_num": "2024-011437-CA-01",
+      "doc_num": "2020-006208-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -174,11 +174,11 @@
       "score": 90
     },
     {
-      "doc_num": "2024-016146-CA-01",
+      "doc_num": "2022-005589-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -207,11 +207,11 @@
       "score": 90
     },
     {
-      "doc_num": "2025-004946-CA-01",
+      "doc_num": "2023-000769-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -240,11 +240,11 @@
       "score": 90
     },
     {
-      "doc_num": "2025-006330-CA-01",
+      "doc_num": "2023-017462-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -273,11 +273,11 @@
       "score": 90
     },
     {
-      "doc_num": "2025-008043-CA-01",
+      "doc_num": "2023-019446-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -306,11 +306,11 @@
       "score": 90
     },
     {
-      "doc_num": "2025-009981-CA-01",
+      "doc_num": "2024-000409-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -339,11 +339,44 @@
       "score": 90
     },
     {
-      "doc_num": "Preview Items For Sale Tuesday December 1, 2026 Search < < Previous Auction Next Auction > > Current Pursuant to new legislation effective July 1, 2008, F. S. 45.031(10), and F. S. 197.542 (4)(a),(b) the Clerk may conduct the sale of real or personal property under an order or judgment by electronic means, and tax deed sales in lieu of public outcry. Running Auctions There are no cases currently being auctioned. Auctions Waiting page of 1 page of 1 Auctions Closed or Canceled page of 2 Auction Sold 12/01/2026 09:01 AM ET Amount $160,100.00 Sold To Plaintiff Auction Type: FORECLOSURE Case #: 2018-010820-CA-01 Final Judgment Amount: $213,873.91 Parcel ID: 30-2011-075-2720 Property Address: 18348 NW 68 AVE P HIALEAH, FL- 33015 Assessed Value: $130,777.00 Plaintiff Max Bid: Hidden Auction Sold 12/01/2026 09:02 AM ET Amount $12,900.00 Sold To Plaintiff Auction Type: FORECLOSURE Case #: 2023-027169-CA-01 Final Judgment Amount: $546,340.27 Parcel ID: 23-3209-053-0530 Property Address: 7910 HARBOR ISLAND DR 1106B NORTH BAY VILLAGE, FL- 33141 Assessed Value: $520,146.00 Plaintiff Max Bid: Hidden Auction Sold 12/01/2026 09:09 AM ET Amount $531,100.00 Sold To Plaintiff Auction Type: FORECLOSURE Case #: 2024-000006-CA-01 Final Judgment Amount: $679,576.48 Parcel ID: Property Appraiser Property Address: 29490 SW 193RD AVE HOMESTEAD, FL- 33030 Plaintiff Max Bid: Hidden Auction Sold 12/01/2026 09:10 AM ET Amount $342,100.00 Sold To 3rd Party Bidder Auction Type: FORECLOSURE Case #: 2024-003125-CA-01 Final Judgment Amount: $499,628.02 Parcel ID: 06-2219-012-0070 Property Address: 985 NE 146 ST NORTH MIAMI, FL- 33161 Assessed Value: $315,864.00 Plaintiff Max Bid: $342,000.00 Auction Status Canceled per Bankruptcy Auction Type: FORECLOSURE Case #: 2024-011437-CA-01 Final Judgment Amount: $409,006.56 Parcel ID: 32-2023-007-1330 Property Address: 7427 BIG CYPRESS DR MIAMI LAKES, FL- 33014 Assessed Value: $161,361.00 Plaintiff Max Bid: Hidden Auction Status Canceled per Order Auction Type: FORECLOSURE Case #: 2024-016146-CA-01 Final Judgment Amount: $446,768.38 Parcel ID: 01-4105-048-0070 Property Address: 619 SW 39 AVE CORAL GABLES, FL- 33134 Assessed Value: $377,204.00 Plaintiff Max Bid: Hidden Auction Sold 12/01/2026 09:21 AM ET Amount $164,200.00 Sold To 3rd Party Bidder Auction Type: FORECLOSURE Case #: 2025-004946-CA-01 Final Judgment Amount: $9,198.76 Parcel ID: 35-3020-003-0090 Property Address: 9735 NW 52 ST 402 DORAL, FL- 33178 Assessed Value: $349,479.00 Plaintiff Max Bid: Hidden Auction Sold 12/01/2026 09:22 AM ET Amount $5,100.00 Sold To Plaintiff Auction Type: FORECLOSURE Case #: 2025-006330-CA-01 Final Judgment Amount: $339,113.64 Parcel ID: 30-3116-009-2621 Property Address: 3065 NW 55 ST MIAMI, FL- 33142 Assessed Value: $207,919.00 Plaintiff Max Bid: $330,000.00 Auction Status Canceled per County Auction Type: FORECLOSURE Case #: 2025-008043-CA-01 Final Judgment Amount: $417,434.59 Parcel ID: 04-3106-048-0430 Property Address: 134 W 35 ST HIALEAH, FL- 33012 Assessed Value: $450,810.00 Plaintiff Max Bid: $426,375.92 Auction Sold 12/01/2026 09:23 AM ET Amount $700.00 Sold To Plaintiff Auction Type: FORECLOSURE Case #: 2025-009981-CA-01 Final Judgment Amount: $33,882.61 Parcel ID: 30-4008-040-1400 Property Address: 1815 SW 107 AVE 1710 MIAMI, FL- 33165 Assessed Value: $268,028.00 Plaintiff Max Bid: $33,882.61 page of 2 1528927,1521694,1528437,1523082,1522739,1523777,1527773,1527155,1519117,1527696,1527723,1523761,1521695,1525268",
+      "doc_num": "2025-024503-CA-01",
       "doc_type": "FRCL",
       "cat": "foreclosure",
       "cat_label": "Foreclosure Auction",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
+      "frcl_sale_date": "",
+      "owner": "",
+      "contact": "",
+      "grantee": "Plaintiff Max Bid:",
+      "amount": 0.0,
+      "legal": "",
+      "folio": "Parcel ID:",
+      "prop_address": "Property Address:",
+      "prop_city": "Miami",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "",
+      "sources": [
+        "FRCL_PREVIEW"
+      ],
+      "match_confidence": "HIGH",
+      "flags": [
+        "Pre-foreclosure",
+        "Lis pendens",
+        "New this week"
+      ],
+      "score": 90
+    },
+    {
+      "doc_num": "Preview Items For Sale Monday December 7, 2026 Search < < Previous Auction Next Auction > > Current Pursuant to new legislation effective July 1, 2008, F. S. 45.031(10), and F. S. 197.542 (4)(a),(b) the Clerk may conduct the sale of real or personal property under an order or judgment by electronic means, and tax deed sales in lieu of public outcry. Running Auctions There are no cases currently being auctioned. Auctions Waiting page of 4 Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2016-002450-CA-01 Final Judgment Amount: $372,260.06 Parcel ID: 30-4909-011-0380 Property Address: 15357 SW 12 TER MIAMI, FL- 33194 Assessed Value: $532,002.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2018-006005-CA-01 Final Judgment Amount: $426,656.01 Parcel ID: 01-3123-007-0050 Property Address: 4330 NW 11 AVE MIAMI, FL- 33127 Assessed Value: $176,259.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2019-011071-CA-01 Final Judgment Amount: $1,341,520.41 Parcel ID: 30-5009-018-0030 Property Address: 11305 SW 93 CT MIAMI, FL- 33176 Assessed Value: $686,841.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2019-028750-CA-01 Final Judgment Amount: $233,626.30 Parcel ID: 30-5913-026-2770 Property Address: 12488 SW 122 ST MIAMI, FL- 33186 Assessed Value: $388,132.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2020-006208-CA-01 Final Judgment Amount: $261,024.38 Parcel ID: 30-4926-053-0750 Property Address: 6463 SW 128 CT MIAMI, FL- 33183 Assessed Value: $98,759.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2022-005589-CA-01 Final Judgment Amount: $327,572.03 Parcel ID: 01-3123-020-0021 Property Address: 1168 NW 41 ST MIAMI, FL- 33127 Assessed Value: $260,378.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2023-000769-CA-01 Final Judgment Amount: $458,821.76 Parcel ID: 30-5904-002-1470 Property Address: 9637 SW 147 CT MIAMI, FL- 33196 Assessed Value: $120,916.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2023-017462-CA-01 Final Judgment Amount: $671,751.92 Parcel ID: 30-5007-021-0210 Property Address: 11655 SW 112 AVE MIAMI, FL- 33176 Assessed Value: $456,150.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2023-019446-CA-01 Final Judgment Amount: $28,274.97 Parcel ID: 30-6911-023-0410 Property Address: 21230 SW 127 PL MIAMI, FL- 33177 Assessed Value: $517,542.00 Plaintiff Max Bid: Hidden Auction Starts 12/07/2026 09:00 AM ET Auction Type: FORECLOSURE Case #: 2024-000409-CA-01 Final Judgment Amount: $459,934.86 Parcel ID: 30-6912-040-0490 Property Address: 20832 SW 125 AVENUE RD MIAMI, FL- 33177 Assessed Value: $97,719.00 Plaintiff Max Bid: Hidden page of 4 Auctions Closed or Canceled page of 1 Auction Status Canceled per Bankruptcy Auction Type: FORECLOSURE Case #: 2017-030005-CA-01 Final Judgment Amount: $59,090.16 Parcel ID: Property Appraiser Plaintiff Max Bid: Hidden Auction Status Canceled per County Auction Type: FORECLOSURE Case #: 2025-022263-CA-01 Final Judgment Amount: $115,660.85 Parcel ID: Property Appraiser Plaintiff Max Bid: Hidden Auction Status Canceled per County Auction Type: FORECLOSURE Case #: 2025-024503-CA-01 Final Judgment Amount: $506,392.26 Parcel ID: 10-7910-017-0380 Property Address: 1361 NE 42 AVE HOMESTEAD, FL- 33033 Assessed Value: $488,956.00 Plaintiff Max Bid: Hidden page of 1 1525659,1521112,1527744,1527958,1523939,1522846,1522321,1526388,1526661,1521540,1526275,1526373,1519425,1517914,1525284,1526403,1525279,1526762,1529677,1526413,1528972,1522156,1526660,1525309,1526764,1519114,1518937,1526405,1525276,1525308,1526402,1528754,1517916,1520538,1519990,1526758,1526406",
+      "doc_type": "FRCL",
+      "cat": "foreclosure",
+      "cat_label": "Foreclosure Auction",
+      "filed": "2026-12-03",
       "frcl_sale_date": "",
       "owner": "",
       "contact": "",
@@ -364,6 +397,72 @@
         "FRCL_PREVIEW"
       ],
       "match_confidence": "LOW",
+      "flags": [
+        "Pre-foreclosure",
+        "Lis pendens",
+        "New this week"
+      ],
+      "score": 85
+    },
+    {
+      "doc_num": "2017-030005-CA-01",
+      "doc_type": "FRCL",
+      "cat": "foreclosure",
+      "cat_label": "Foreclosure Auction",
+      "filed": "2026-12-03",
+      "frcl_sale_date": "",
+      "owner": "",
+      "contact": "",
+      "grantee": "Plaintiff Max Bid:",
+      "amount": 0.0,
+      "legal": "",
+      "folio": "Parcel ID:",
+      "prop_address": "",
+      "prop_city": "Miami",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "",
+      "sources": [
+        "FRCL_PREVIEW"
+      ],
+      "match_confidence": "HIGH",
+      "flags": [
+        "Pre-foreclosure",
+        "Lis pendens",
+        "New this week"
+      ],
+      "score": 85
+    },
+    {
+      "doc_num": "2025-022263-CA-01",
+      "doc_type": "FRCL",
+      "cat": "foreclosure",
+      "cat_label": "Foreclosure Auction",
+      "filed": "2026-12-03",
+      "frcl_sale_date": "",
+      "owner": "",
+      "contact": "",
+      "grantee": "Plaintiff Max Bid:",
+      "amount": 0.0,
+      "legal": "",
+      "folio": "Parcel ID:",
+      "prop_address": "",
+      "prop_city": "Miami",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "",
+      "sources": [
+        "FRCL_PREVIEW"
+      ],
+      "match_confidence": "HIGH",
       "flags": [
         "Pre-foreclosure",
         "Lis pendens",
